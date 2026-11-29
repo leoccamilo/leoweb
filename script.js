@@ -60,7 +60,10 @@ const translations = {
     detailPersonalItem2:
       "CorretorOnline: local app for real-estate comparables search and valuation support workflows.",
     detailPersonalItem3:
-      "Both projects were built to solve real day-to-day needs with practical and simple user flows.",
+      "Pescados do Alexandre and CorretorOnline were built to solve real day-to-day needs with simple user flows.",
+    detailPersonalRkLink: "RK Bar — Digital menu demo",
+    detailPersonalRkDescription:
+      "Interactive restaurant menu with search, categories, and dish details.",
 
     engineeringFocusTitle: "Engineering Focus",
     focusDomain1: "RAN optimization in live networks",
@@ -263,7 +266,10 @@ const translations = {
     detailPersonalItem2:
       "CorretorOnline: app local para busca de comparáveis imobiliários e suporte ao fluxo de avaliação.",
     detailPersonalItem3:
-      "Os dois projetos foram criados para resolver necessidades reais do dia a dia com fluxo prático e simples.",
+      "Pescados do Alexandre e CorretorOnline foram criados para resolver necessidades reais do dia a dia com fluxos simples.",
+    detailPersonalRkLink: "RK Bar — Cardápio digital demonstrativo",
+    detailPersonalRkDescription:
+      "Cardápio interativo de restaurante com busca, categorias e detalhes dos pratos.",
 
     engineeringFocusTitle: "Foco de Engenharia",
     focusDomain1: "Otimização de RAN em rede ativa",
