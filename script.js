@@ -62,6 +62,8 @@ const translations = {
     detailPersonalItem3:
       "Pescados do Alexandre and CorretorOnline were built to solve real day-to-day needs with simple user flows.",
     detailPersonalRkLink: "RK Bar — Digital menu demo",
+    caseRkTitle: "RK Bar (Personal Project)",
+    caseRkOpen: "Open the digital menu demo",
     detailPersonalRkDescription:
       "Interactive restaurant menu with search, categories, and dish details.",
 
@@ -268,6 +270,8 @@ const translations = {
     detailPersonalItem3:
       "Pescados do Alexandre e CorretorOnline foram criados para resolver necessidades reais do dia a dia com fluxos simples.",
     detailPersonalRkLink: "RK Bar — Cardápio digital demonstrativo",
+    caseRkTitle: "RK Bar (Projeto Pessoal)",
+    caseRkOpen: "Abrir cardápio digital demonstrativo",
     detailPersonalRkDescription:
       "Cardápio interativo de restaurante com busca, categorias e detalhes dos pratos.",
 
