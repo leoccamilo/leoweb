@@ -63,6 +63,9 @@ const translations = {
       "Pescados do Alexandre and CorretorOnline were built to solve real day-to-day needs with simple user flows.",
     detailPersonalRkLink: "RK Bar — Digital menu demo",
     caseRkTitle: "RK Bar (Personal Project)",
+    caseRkProblem: "Show how a restaurant can present its menu online for customers browsing on their phones.",
+    caseRkSolution: "Built a responsive menu with search, categories, dish photos, and demonstrations of WhatsApp and Pix.",
+    caseRkImpact: "Visitors can try the full menu experience without placing an order or making a payment.",
     caseRkOpen: "Open the digital menu demo",
     detailPersonalRkDescription:
       "Interactive restaurant menu with search, categories, and dish details.",
@@ -271,6 +274,9 @@ const translations = {
       "Pescados do Alexandre e CorretorOnline foram criados para resolver necessidades reais do dia a dia com fluxos simples.",
     detailPersonalRkLink: "RK Bar — Cardápio digital demonstrativo",
     caseRkTitle: "RK Bar (Projeto Pessoal)",
+    caseRkProblem: "Mostrar como um restaurante pode apresentar seu card?pio online para quem consulta pelo celular.",
+    caseRkSolution: "Criei um card?pio responsivo com busca, categorias, fotos dos pratos e demonstra??es de WhatsApp e Pix.",
+    caseRkImpact: "Quem visita pode experimentar o fluxo completo de consulta sem fazer pedidos ou pagamentos.",
     caseRkOpen: "Abrir cardápio digital demonstrativo",
     detailPersonalRkDescription:
       "Cardápio interativo de restaurante com busca, categorias e detalhes dos pratos.",
