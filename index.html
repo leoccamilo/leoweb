@@ -130,6 +130,41 @@
     <section class="panel reveal" id="selected-projects-section">
       <h2 data-i18n="casesTitle">Selected Projects</h2>
       <div class="project-grid">
+        <article class="project-card" data-project-topics="ran">
+          <h3>MoB Tool Box</h3>
+          <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="caseToolBoxProblem">Mobility analysis, network access and script generation lived in separate tools.</span></p>
+          <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="caseToolBoxSolution">One web platform that brings together the ENM Manager terminal, the Neighbor Viewer map, the MoB workflow and the MoBot assistant.</span></p>
+          <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="caseToolBoxResult">Engineers go from finding a missing neighbor to generating the script without changing tools.</span></p>
+        </article>
+
+        <article class="project-card" data-project-topics="ran,ai-delivery">
+          <h3>MoBot</h3>
+          <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="caseMobotProblem">Answering a mobility question meant crossing several network files by hand.</span></p>
+          <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="caseMobotSolution">An assistant that understands the engineer's question, while filters and calculations run in code. Conceptual questions are answered from technical documentation (RAG). It can also run on a local model.</span></p>
+          <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="caseMobotResult">Engineers ask in their own words and can check the data behind the answer.</span></p>
+        </article>
+
+        <article class="project-card" data-project-topics="ran,ai-delivery">
+          <h3>MoB Legends</h3>
+          <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="caseLegendsProblem">After a network change, someone has to follow the next measurements and work out what really changed.</span></p>
+          <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="caseLegendsSolution">Specialized agents with separate roles: Ramos decides who handles each request, and LiveBot compares the network before and after. Conclusions come from recorded data, not from the model's memory.</span></p>
+          <p><strong data-i18n="statusLabel">Status:</strong> <span data-i18n="caseLegendsResult">In development.</span></p>
+        </article>
+
+        <article class="project-card" data-project-topics="ran">
+          <h3>Driveless RF Analysis</h3>
+          <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="caseDrivelessProblem">Measuring coverage in the field depends on physical drive tests.</span></p>
+          <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="caseDrivelessSolution">A Python decoder extracts MDT measurements from LTE and 5G cell traces, and machine learning estimates the position of samples that arrive without coordinates.</span></p>
+          <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="caseDrivelessResult">Coverage, quality and throughput can be explored on a map using data the network already produces.</span></p>
+        </article>
+
+        <article class="project-card" data-project-topics="ai-delivery">
+          <h3>Beth</h3>
+          <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="caseBethProblem">Simple, routine engineering tasks do not always need a paid cloud model.</span></p>
+          <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="caseBethSolution">A local assistant built on an open-weight model, specialized with fine-tuning (QLoRA) and measured with its own benchmark.</span></p>
+          <p><strong data-i18n="statusLabel">Status:</strong> <span data-i18n="caseBethResult">Research and development in progress.</span></p>
+        </article>
+
         <article class="project-card" data-project-topics="personal-projects">
           <h3 data-i18n="case1Title">Pescados do Alexandre (Personal Project)</h3>
           <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="case1Problem">Stock and margin tracking for a small business was fragmented and manual.</span></p>
@@ -143,7 +178,7 @@
           <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="case2Problem">Property evaluations for sale and rental scenarios were slow and inconsistent.</span></p>
           <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="case2Solution">Built an application to organize analysis inputs and generate valuation support outputs.</span></p>
           <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="case2Impact">Reduced manual rework and improved consistency in the assessment process.</span></p>
-          <a href="https://github.com/leoccamilo/corretoronline" target="_blank" rel="noopener noreferrer" data-i18n="openRepo">View repo</a>
+          <p class="dl-meta" data-i18n="privateRepo">Private repository</p>
         </article>
 
         <article class="project-card" id="project-rk-bar" data-project-topics="personal-projects">
@@ -169,7 +204,7 @@
           <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="case4Problem">ENM operations needed faster execution of recurring commands and session workflows.</span></p>
           <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="case4Solution">Built a manager for SSH/SFTP sessions, quick commands, and script scheduling focused on telecom operations.</span></p>
           <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="case4Impact">Improved operational consistency and reduced repetitive command handling during network routines.</span></p>
-          <a href="https://github.com/leoccamilo/MoB-ENM-Manager" target="_blank" rel="noopener noreferrer" data-i18n="openRepo">View repo</a>
+          <a href="downloads/MoB_ENM_Manager.mp4" target="_blank" rel="noopener noreferrer" data-i18n="watchDemo">▶ Watch demo video</a>
         </article>
 
         <article class="project-card" data-project-topics="ran">
@@ -186,7 +221,7 @@
           <p><strong data-i18n="problemLabel">Problem:</strong> <span data-i18n="case6Problem">Neighbor analysis for NSA/SA mobility is hard to validate with raw tables and fragmented files.</span></p>
           <p><strong data-i18n="solutionLabel">Solution:</strong> <span data-i18n="case6Solution">Built an interactive viewer with map-based relation analysis and export routines for neighbor updates.</span></p>
           <p><strong data-i18n="impactLabel">Impact:</strong> <span data-i18n="case6Impact">Made neighbor troubleshooting faster and improved consistency when preparing relation updates.</span></p>
-          <a href="https://github.com/leoccamilo/Neighbor_Viewer" target="_blank" rel="noopener noreferrer" data-i18n="openRepo">View repo</a>
+          <p class="dl-meta" data-i18n="privateRepo">Private repository</p>
         </article>
       </div>
     </section>
@@ -358,10 +393,10 @@
 
   <footer class="container reveal">
     <p><span data-i18n="githubLabel">GitHub profile:</span> <a href="https://github.com/leoccamilo" target="_blank" rel="noopener noreferrer">github.com/leoccamilo</a></p>
-    <p><span data-i18n="linkedinLabel">LinkedIn:</span> <a href="https://www.linkedin.com/in/leonardo-c-8163a120/" target="_blank" rel="noopener noreferrer">linkedin.com/in/leonardo-c-8163a120</a></p>
+    <p><span data-i18n="linkedinLabel">LinkedIn:</span> <a href="https://www.linkedin.com/in/leoccamilo/" target="_blank" rel="noopener noreferrer">linkedin.com/in/leoccamilo</a></p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=20261220"></script>
   <script data-goatcounter="https://leoccamilo.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

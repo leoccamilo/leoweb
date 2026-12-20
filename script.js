@@ -107,6 +107,37 @@ const translations = {
     viewCredential: "View credential",
 
     casesTitle: "Selected Projects",
+    caseToolBoxProblem:
+      "Mobility analysis, network access and script generation lived in separate tools.",
+    caseToolBoxSolution:
+      "One web platform that brings together the ENM Manager terminal, the Neighbor Viewer map, the MoB workflow and the MoBot assistant.",
+    caseToolBoxResult:
+      "Engineers go from finding a missing neighbor to generating the script without changing tools.",
+    caseMobotProblem:
+      "Answering a mobility question meant crossing several network files by hand.",
+    caseMobotSolution:
+      "An assistant that understands the engineer's question, while filters and calculations run in code. Conceptual questions are answered from technical documentation (RAG). It can also run on a local model.",
+    caseMobotResult:
+      "Engineers ask in their own words and can check the data behind the answer.",
+    caseLegendsProblem:
+      "After a network change, someone has to follow the next measurements and work out what really changed.",
+    caseLegendsSolution:
+      "Specialized agents with separate roles: Ramos decides who handles each request, and LiveBot compares the network before and after. Conclusions come from recorded data, not from the model's memory.",
+    caseLegendsResult:
+      "In development.",
+    caseDrivelessProblem:
+      "Measuring coverage in the field depends on physical drive tests.",
+    caseDrivelessSolution:
+      "A Python decoder extracts MDT measurements from LTE and 5G cell traces, and machine learning estimates the position of samples that arrive without coordinates.",
+    caseDrivelessResult:
+      "Coverage, quality and throughput can be explored on a map using data the network already produces.",
+    caseBethProblem:
+      "Simple, routine engineering tasks do not always need a paid cloud model.",
+    caseBethSolution:
+      "A local assistant built on an open-weight model, specialized with fine-tuning (QLoRA) and measured with its own benchmark.",
+    caseBethResult:
+      "Research and development in progress.",
+
     case1Title: "Pescados do Alexandre (Personal Project)",
     case1Problem: "Stock and margin tracking for a small business was fragmented and manual.",
     case1Solution:
@@ -205,7 +236,10 @@ const translations = {
     problemLabel: "Problem:",
     solutionLabel: "Solution:",
     impactLabel: "Impact:",
+    statusLabel: "Status:",
+    privateRepo: "Private repository",
     openRepo: "View repo",
+    downloadAvailable: "↓ Download available",
     githubLabel: "GitHub profile:",
     linkedinLabel: "LinkedIn:"
   },
@@ -274,8 +308,8 @@ const translations = {
       "Pescados do Alexandre e CorretorOnline foram criados para resolver necessidades reais do dia a dia com fluxos simples.",
     detailPersonalRkLink: "RK Bar — Cardápio digital demonstrativo",
     caseRkTitle: "RK Bar (Projeto Pessoal)",
-    caseRkProblem: "Mostrar como um restaurante pode apresentar seu card?pio online para quem consulta pelo celular.",
-    caseRkSolution: "Criei um card?pio responsivo com busca, categorias, fotos dos pratos e demonstra??es de WhatsApp e Pix.",
+    caseRkProblem: "Mostrar como um restaurante pode apresentar seu cardápio online para quem consulta pelo celular.",
+    caseRkSolution: "Criei um cardápio responsivo com busca, categorias, fotos dos pratos e demonstrações de WhatsApp e Pix.",
     caseRkImpact: "Quem visita pode experimentar o fluxo completo de consulta sem fazer pedidos ou pagamentos.",
     caseRkOpen: "Abrir cardápio digital demonstrativo",
     detailPersonalRkDescription:
@@ -318,6 +352,37 @@ const translations = {
     viewCredential: "Ver credencial",
 
     casesTitle: "Projetos Selecionados",
+    caseToolBoxProblem:
+      "Análise de mobilidade, acesso à rede e geração de scripts ficavam em ferramentas separadas.",
+    caseToolBoxSolution:
+      "Uma plataforma web que reúne o terminal do ENM Manager, o mapa do Neighbor Viewer, o fluxo do MoB e o assistente MoBot.",
+    caseToolBoxResult:
+      "O engenheiro vai da vizinha faltante ao script gerado sem trocar de ferramenta.",
+    caseMobotProblem:
+      "Responder uma dúvida de mobilidade exigia cruzar vários arquivos da rede na mão.",
+    caseMobotSolution:
+      "Um assistente que entende a pergunta do engenheiro, enquanto filtros e cálculos rodam em código. Dúvidas conceituais são respondidas com base em documentação técnica (RAG). Também roda com modelo local.",
+    caseMobotResult:
+      "O engenheiro pergunta do jeito dele e consegue conferir os dados por trás da resposta.",
+    caseLegendsProblem:
+      "Depois de uma alteração na rede, alguém precisa acompanhar as próximas medições e entender o que mudou de fato.",
+    caseLegendsSolution:
+      "Agentes especializados com papéis separados: o Ramos decide quem atende cada pedido e o LiveBot compara a rede antes e depois. As conclusões vêm de dados registrados, não da memória do modelo.",
+    caseLegendsResult:
+      "Em desenvolvimento.",
+    caseDrivelessProblem:
+      "Medir cobertura em campo depende de drive test.",
+    caseDrivelessSolution:
+      "Um decoder em Python extrai medições MDT dos traces de célula LTE e 5G, e machine learning estima a posição das amostras que chegam sem coordenadas.",
+    caseDrivelessResult:
+      "Cobertura, qualidade e throughput podem ser explorados no mapa com dados que a rede já produz.",
+    caseBethProblem:
+      "Tarefas simples e rotineiras de engenharia nem sempre precisam de um modelo pago na nuvem.",
+    caseBethSolution:
+      "Um assistente local sobre um modelo de pesos abertos, especializado com fine-tuning (QLoRA) e medido com um benchmark próprio.",
+    caseBethResult:
+      "Pesquisa e desenvolvimento em andamento.",
+
     case1Title: "Pescados do Alexandre (Projeto Pessoal)",
     case1Problem: "O controle de estoque e margem de um pequeno negócio era fragmentado e manual.",
     case1Solution:
@@ -415,7 +480,10 @@ const translations = {
     problemLabel: "Problema:",
     solutionLabel: "Solução:",
     impactLabel: "Impacto:",
+    statusLabel: "Situação:",
+    privateRepo: "Repositório privado",
     openRepo: "Ver repositório",
+    downloadAvailable: "↓ Download disponível",
     githubLabel: "Perfil GitHub:",
     linkedinLabel: "LinkedIn:"
   }
@@ -514,7 +582,7 @@ function updateSectionVisibility(topic) {
   }
 
   if (selectedProjectsSection) {
-    selectedProjectsSection.hidden = topic === "certifications" || topic === "ran" || topic === "ai-delivery";
+    selectedProjectsSection.hidden = topic === "certifications" || topic === "ran";
   }
 
   if (downloadsSection) {
