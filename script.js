@@ -116,7 +116,7 @@ const translations = {
     caseMobotProblem:
       "Answering a mobility question meant crossing several network files by hand.",
     caseMobotSolution:
-      "An assistant that understands the engineer's question, while filters and calculations run in code. Conceptual questions are answered from technical documentation (RAG). It can also run on a local model.",
+      "An assistant that understands the engineer's question, while filters and calculations run in code. Conceptual questions are answered from technical documentation (RAG). Built to run on a local model.",
     caseMobotResult:
       "Engineers ask in their own words and can check the data behind the answer.",
     caseLegendsProblem:
@@ -361,7 +361,7 @@ const translations = {
     caseMobotProblem:
       "Responder uma dúvida de mobilidade exigia cruzar vários arquivos da rede na mão.",
     caseMobotSolution:
-      "Um assistente que entende a pergunta do engenheiro, enquanto filtros e cálculos rodam em código. Dúvidas conceituais são respondidas com base em documentação técnica (RAG). Também roda com modelo local.",
+      "Um assistente que entende a pergunta do engenheiro, enquanto filtros e cálculos rodam em código. Dúvidas conceituais são respondidas com base em documentação técnica (RAG). Feito para rodar com modelo local.",
     caseMobotResult:
       "O engenheiro pergunta do jeito dele e consegue conferir os dados por trás da resposta.",
     caseLegendsProblem:
